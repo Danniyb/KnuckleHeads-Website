@@ -1,0 +1,12 @@
+{
+  "name": "knuckleheads-marketing-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Knuckleheads Marketing website with Google Calendar booking (Netlify)",
+  "scripts": {
+    "dev": "netlify dev",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
